@@ -1,0 +1,4 @@
+const toggle=document.querySelector('.mobile-toggle');const links=document.querySelector('.links');if(toggle&&links)toggle.addEventListener('click',()=>links.classList.toggle('open'));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const year=document.querySelector('[data-year]');if(year)year.textContent=new Date().getFullYear();
+const form=document.querySelector('#contact-form');if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const subject=encodeURIComponent('Website enquiry - '+d.get('name'));const body=encodeURIComponent(`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nCompany: ${d.get('company')}\n\n${d.get('message')}`);window.location.href=`mailto:info@relvoran.com?subject=${subject}&body=${body}`});

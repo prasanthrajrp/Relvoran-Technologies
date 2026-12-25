@@ -1,15 +1,16 @@
-RELVORAN TECHNOLOGIES — Website starter
+RELVORAN TECHNOLOGIES - Premium multi-page website
 
-Contents
-- index.html: responsive company landing page
-- styles.css: layout, responsive styling and animations
-- script.js: mobile navigation, reveal animations and scroll progress
-- assets/: logo crops based on the user-provided selected logo sheet
+Pages: index.html, about.html, services.html, contact.html
+Assets: assets/relvoran-logo.jpg (cropped from the exact logo board supplied by the client)
 
-Preview
-Open index.html in a modern browser. Google Fonts are loaded from Google Fonts, so an internet connection improves typography. The rest of the site is static and does not require a backend.
+Deployment: upload the contents of this folder to the root of the GitHub repository and enable GitHub Pages from main / (root).
 
-Before publishing
-1. Confirm the final logo artwork with the designer and replace assets/relvoran-logo.jpg and assets/relvoran-mark.jpg with clean transparent PNG/SVG exports.
-2. Confirm service descriptions, legal business name, address, phone and any social links before adding them. No testimonials, client logos or performance claims have been invented.
-3. Connect the domain relvoran.com to your chosen static host and configure HTTPS.
+Contact details included:
+info@relvoran.com
+support@relvoran.com
+sales@relvoran.com
+careers@relvoran.com
++91 89437 07918
+Trivandrum, Kerala, India
+
+The contact form uses a mailto action and does not store submissions. Google Fonts requires internet access. Animations respect the browser's general reduced-motion preferences only partially; further accessibility refinements can be added if needed.
