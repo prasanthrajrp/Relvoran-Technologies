@@ -1,16 +1,9 @@
-RELVORAN TECHNOLOGIES - Premium multi-page website
-
-Pages: index.html, about.html, services.html, contact.html
-Assets: assets/relvoran-logo.jpg (cropped from the exact logo board supplied by the client)
-
-Deployment: upload the contents of this folder to the root of the GitHub repository and enable GitHub Pages from main / (root).
-
-Contact details included:
-info@relvoran.com
-support@relvoran.com
-sales@relvoran.com
-careers@relvoran.com
-+91 89437 07918
-Trivandrum, Kerala, India
-
-The contact form uses a mailto action and does not store submissions. Google Fonts requires internet access. Animations respect the browser's general reduced-motion preferences only partially; further accessibility refinements can be added if needed.
+RELVORAN TECHNOLOGIES — PREMIUM STATIC WEBSITE
+Four pages: Home, About, Services, Contact.
+The logo assets are extracted from the exact logo sheet supplied by the user. No replacement logo concept is used.
+Upload the CONTENTS of this folder to the root of the GitHub repository.
+GitHub Pages: Repository Settings > Pages > Deploy from a branch > main > /(root) > Save.
+The contact form opens the visitor's email app addressed to sales@relvoran.com; it does not store submissions.
+Location shown: Trivandrum, Kerala, India.
+No founder name is displayed. No incorporation claim is made.
+Contact: info@relvoran.com, support@relvoran.com, sales@relvoran.com, careers@relvoran.com, +91 89437 07918.
